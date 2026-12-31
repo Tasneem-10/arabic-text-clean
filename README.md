@@ -215,8 +215,8 @@ Being straight about the edges:
 **التثبيت:** مفيش حاجة تتثبت. بايثون 3.8 أو أحدث، ومكتبات بايثون القياسية بس.
 
 ```bash
-python arabic_text_clean.py نص.txt -o نص_نظيف.txt
-python arabic_text_clean.py نص.txt --remove-punctuation --remove-stopwords -o نص_نظيف.txt
+python arabic_text_clean.py input.txt -o clean.txt
+python arabic_text_clean.py input.txt --remove-punctuation --remove-stopwords -o clean.txt
 python arabic_text_clean.py --json      # تجربة سريعة على مثال جاهز
 ```
 
