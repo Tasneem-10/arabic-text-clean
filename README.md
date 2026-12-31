@@ -148,7 +148,7 @@ list with `--stopwords-file`.
 ## Measured
 
 On the Arabic Wikipedia article for مصر (94 KB, 15,456 words, 544 diacritics),
-Python 3.11 on a normal laptop:
+Python 3.10 on Linux, best of five runs:
 
 | Pipeline | Time | Words out |
 | --- | --- | --- |
